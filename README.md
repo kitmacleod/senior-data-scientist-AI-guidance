@@ -1,6 +1,6 @@
 # Senior Data Scientist AI Guidance
 
-Version 0.1.0
+Version 0.2.0
 
 A small, versioned set of reusable guidance for using capable LLMs as senior-standard data-science collaborators. The project separates concise behavioural instructions from a fuller professional playbook so the model gets strong defaults without turning the instruction block into a textbook.
 
