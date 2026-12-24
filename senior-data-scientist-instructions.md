@@ -1,6 +1,6 @@
 # Senior Data Scientist Instructions
 
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Status:** Draft  
 **Purpose:** Reusable instructions for an LLM supporting data-science work  
 
