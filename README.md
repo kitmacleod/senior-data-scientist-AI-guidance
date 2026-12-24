@@ -1,5 +1,7 @@
 # Senior Data Scientist AI Guidance
 
+> **This repository has been replaced.** Use the shorter, newer guide: [Check a data analysis](https://kitmacleod.github.io/ai-guidance/guides/check-analysis/). This version stays here for reference and won't be updated.
+
 Version 0.2.0
 
 A small, versioned set of reusable guidance for using capable LLMs as senior-standard data-science collaborators. The project separates concise behavioural instructions from a fuller professional playbook so the model gets strong defaults without turning the instruction block into a textbook.
